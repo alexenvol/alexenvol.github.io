@@ -9,11 +9,11 @@
 
 ## Consulter le site en local
 
-Le site utilise HTML, CSS et JavaScript sans dépendance ni compilation. Ouvrir `dist/index.html` dans un navigateur depuis le dépôt [Portfolio](https://github.com/alexenvol/Portfolio). Dans le [dépôt GitHub Pages](https://github.com/alexenvol/alexenvol.github.io), ouvrir directement `index.html` à la racine.
+Le site utilise HTML, CSS et JavaScript sans dépendance ni compilation. Après avoir cloné [le dépôt du portfolio](https://github.com/alexenvol/alexenvol.github.io), ouvrir `index.html` dans un navigateur.
 
 ## Modifier le portfolio
 
-Les fichiers de `dist/` sont les sources du site.
+Les sources du site se trouvent à la racine du dépôt.
 
 | Fichier | Contenu |
 | --- | --- |
@@ -25,4 +25,4 @@ Les fichiers de `dist/` sont les sources du site.
 
 ## Publication
 
-GitHub Pages publie la racine de la branche `main` du dépôt `alexenvol/alexenvol.github.io`. Pour mettre le site à jour, reporter le contenu de `dist/` à cette racine et synchroniser le README. Les deux dépôts ont des historiques distincts. Un push vers `Portfolio` seul ne met pas le site en ligne.
+GitHub Pages publie automatiquement [le portfolio](https://alexenvol.github.io/) après chaque push sur la branche `main` de `alexenvol/alexenvol.github.io`. Après avoir vérifié le rendu local et validé les modifications dans un commit, lancer `git push origin main`.

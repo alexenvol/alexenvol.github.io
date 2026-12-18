@@ -19,8 +19,8 @@ Les fichiers de `dist/` sont les sources du site.
 | --- | --- |
 | `index.html` | Présentation, projets, parcours, compétences et coordonnées |
 | `style.css` | Mise en page, adaptation aux écrans mobiles et thèmes clair et sombre |
-| `app.js` | Choix du thème, fiches des projets et suivi de la section active |
-| `sim.webp`, `mea.webp`, `vol.webp` | Illustrations conceptuelles générées pour le portfolio |
+| `app.js` | Thème, fiches projets, progression et transitions au défilement |
+| `horizon.jpg`, `sim.webp`, `mea.webp` | Illustrations conceptuelles générées pour le portfolio |
 | `CV-Alexandre-Perrin.pdf` | CV public téléchargeable |
 
 ## Publication

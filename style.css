@@ -66,6 +66,10 @@ dialog::backdrop{background:#0009;backdrop-filter:blur(12px)}
 dialog div{padding:32px}
 form button{top:16px;right:16px;color:white;background:#071526aa}
 dialog p{margin:15px 0}
+.project-screenshot{margin:24px 0 0}
+.project-screenshot a{display:block;border-radius:12px}
+.project-screenshot img{height:auto;border-radius:inherit}
+.project-screenshot figcaption{margin-top:8px;color:var(--muted);font-size:14px}
 .project-poster{text-decoration:underline;text-underline-offset:.2em}
 body:has(dialog[open]){overflow:hidden}
 .step,footer,#contact,dt,dd{border-top:1px solid var(--line)}

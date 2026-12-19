@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexandre Perrin — Ingénierie généraliste</title>
-<meta name="description" content="Élève ingénieur généraliste à l’ENIB, Alexandre Perrin présente ses missions chez Transavia France et ArianeGroup, ses projets et son CV.">
+<meta name="description" content="Alexandre Perrin présente son parcours et ses projets en ingénierie, en données et en simulation aérienne.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
@@ -12,19 +12,18 @@
 <body>
 <div class="sky" aria-hidden="true"><img src="cockpit.webp" fetchpriority="high" alt=""></div>
 <header><nav>
-<a href="#accueil" class="logo" aria-label="Alexandre Perrin, accueil">AP<span>.</span></a>
-<div class="links"><a href="#accueil" aria-current="location">Accueil</a><a href="#projets">Projets</a><a href="#vol">Vol</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+<a href="#accueil" class="logo" aria-label="Alexandre Perrin, accueil" aria-current="location">AP<span>.</span></a>
+<div class="links"><a href="#projets">Projets</a><a href="#vol">Aviation</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
 <button id="theme" aria-label="Activer le mode clair"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
 </nav></header>
 <main>
 <section id="accueil">
 <div class="opening">
 <div class="wrap">
-<p class="intro">Élève ingénieur généraliste · ENIB</p>
+<p class="intro">Ingénierie · Données · Aviation</p>
 <h1>Alexandre<br>Perrin<span>.</span></h1>
-<p class="bio">En stage de fin d’études chez Transavia France, je travaille sur la gouvernance des données.</p>
-<div class="actions"><a class="primary" href="#projets">Voir mes projets <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-<a class="secondary" href="CV-Alexandre-Perrin.pdf" download>Télécharger mon CV <svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a></div>
+<p class="bio">Je travaille sur la gouvernance des données chez Transavia France et je développe des outils pour la simulation de vol.</p>
+<div class="actions"><a class="primary" href="#projets">Voir mes projets <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></div>
 </div>
 <div class="hero-foot wrap"><a href="#projets"><i aria-hidden="true"></i>Défiler</a><a href="https://www.linkedin.com/in/alexandre-perrin-5253bb1b0">LinkedIn ↗</a><a href="https://github.com/alexenvol">GitHub ↗</a></div>
 </div></section>
@@ -35,25 +34,43 @@
 <div class="cards wrap">
 <article>
 <button aria-haspopup="dialog"><img loading="lazy" src="simnavpro.webp" alt=""><strong>SimNavPro</strong><small>Cartes et entraînement aux approches en simulation aérienne</small><i aria-hidden="true">+</i></button>
-<dialog aria-labelledby="sim"><form method="dialog"><button aria-label="Fermer">×</button></form>
-<img loading="lazy" src="simnavpro.webp" alt="Capture de SimNavPro montrant un vol transatlantique, le trafic et les vents sur le globe">
+<dialog class="simnavpro-dialog" aria-labelledby="sim"><form method="dialog"><button aria-label="Fermer">×</button></form>
+<section class="project-gallery" aria-label="Captures de SimNavPro">
+  <div class="gallery-track" id="simnavpro-captures" tabindex="0" aria-label="Galerie défilante">
+    <figure>
+      <a href="simnavpro.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture du globe">
+        <img src="simnavpro.webp" loading="lazy" width="2000" height="1247" alt="Vol transatlantique, trafic et vents affichés sur le globe de SimNavPro">
+      </a>
+      <figcaption>Vue du globe avec la trajectoire, le trafic et les vents.</figcaption>
+    </figure>
+    <figure>
+      <a href="simnavpro-superposition.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la carte superposée">
+        <img src="simnavpro-superposition.webp" loading="lazy" width="2000" height="1250" alt="Carte d’approche affichée sur le fond satellite de SimNavPro">
+      </a>
+      <figcaption>Carte d’approche de San Francisco superposée au fond satellite.</figcaption>
+    </figure>
+    <figure>
+      <a href="simnavpro-visionneuse.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la visionneuse">
+        <img src="simnavpro-visionneuse.webp" loading="lazy" width="2000" height="1250" alt="Carte d’approche ouverte dans la visionneuse de SimNavPro">
+      </a>
+      <figcaption>Carte ouverte dans la visionneuse, avec zoom et annotation.</figcaption>
+    </figure>
+  </div>
+  <div class="gallery-controls" hidden>
+    <output class="gallery-position" aria-live="polite"></output>
+    <button type="button" class="gallery-prev" aria-label="Image précédente" aria-controls="simnavpro-captures">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+    </button>
+    <button type="button" class="gallery-next" aria-label="Image suivante" aria-controls="simnavpro-captures">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+  </div>
+</section>
 <div><span>Projet personnel</span><h3 id="sim">SimNavPro</h3>
 <p>J’ai développé SimNavPro pour afficher les cartes d’approche, de départ (SID) et d’arrivée (STAR) d’aéroports du monde entier. <b>L’application est exclusivement destinée à la simulation aérienne.</b></p>
 <p>Le but est pédagogique. On peut apprendre à préparer et à réaliser une approche à vue (VFR) ou aux instruments (IFR), refaire la manœuvre et comprendre ses erreurs dans un environnement plus tolérant qu’un vol réel.</p>
 <p>Dans X-Plane 12, SimNavPro affiche le plan de vol importé de SimBrief et la trajectoire suivie sur un globe interactif. Après l’atterrissage, le mode replay permet de revoir l’approche point par point.</p>
 <b>MapLibre · SimBrief · X-Plane 12</b>
-<figure class="project-screenshot">
-  <a href="simnavpro-superposition.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la carte superposée">
-    <img src="simnavpro-superposition.webp" loading="lazy" width="2000" height="1250" alt="Carte d’approche affichée sur le fond satellite de SimNavPro">
-  </a>
-  <figcaption>Carte d’approche de San Francisco superposée au fond satellite.</figcaption>
-</figure>
-<figure class="project-screenshot">
-  <a href="simnavpro-visionneuse.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la visionneuse">
-    <img src="simnavpro-visionneuse.webp" loading="lazy" width="2000" height="1250" alt="Carte d’approche ouverte dans la visionneuse de SimNavPro">
-  </a>
-  <figcaption>La même carte ouverte dans la visionneuse, avec les outils de zoom et d’annotation.</figcaption>
-</figure>
 </div></dialog>
 </article>
 <article>
@@ -107,7 +124,6 @@
 <section class="wrap" id="contact"><p class="intro">04 / Contact</p><h2>Parlons ensemble<span>.</span></h2>
 <p>Une opportunité à me proposer ou une question sur un projet ?</p>
 <a class="primary" href="mailto:alexandreperrin555@gmail.com">alexandreperrin555@gmail.com ↗</a>
-<a class="linkedin" href="CV-Alexandre-Perrin.pdf" download>Télécharger mon CV ↓</a>
 <a class="linkedin" href="https://www.linkedin.com/in/alexandre-perrin-5253bb1b0">LinkedIn ↗</a>
 </section></main>
 <footer class="wrap">© Alexandre Perrin <a href="https://github.com/alexenvol">GitHub ↗</a><a href="#accueil">Haut de page ↑</a></footer>

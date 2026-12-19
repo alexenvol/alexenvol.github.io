@@ -14,13 +14,50 @@ for (const article of document.querySelectorAll('article')) {
   article.querySelector('button').onclick = () => dialog.showModal()
   dialog.onclick = event => { if (event.target === dialog) dialog.close() }
 }
-const links = [...document.querySelectorAll('.links a')]
+const links = [...document.querySelectorAll('nav .logo, nav .links a')]
 const sky = document.querySelector('.sky')
 const opening = document.querySelector('.opening')
 const bridge = document.querySelector('.bridge')
 const intro = bridge.querySelector('.wrap')
 const header = document.querySelector('header')
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
+for (const gallery of document.querySelectorAll('.project-gallery')) {
+  const track = gallery.querySelector('.gallery-track')
+  const controls = gallery.querySelector('.gallery-controls')
+  const position = gallery.querySelector('.gallery-position')
+  const previous = gallery.querySelector('.gallery-prev')
+  const next = gallery.querySelector('.gallery-next')
+  const last = track.childElementCount - 1
+  const current = () => Math.min(last, Math.max(0,
+    Math.round(track.scrollLeft / (track.clientWidth || 1))))
+
+  function updateGallery() {
+    const index = current()
+    const label = `Image ${index + 1} sur ${last + 1}`
+    if (position.textContent !== label) position.textContent = label
+    previous.setAttribute('aria-disabled', String(index === 0))
+    next.setAttribute('aria-disabled', String(index === last))
+  }
+
+  function moveGallery(direction) {
+    const target = Math.min(last, Math.max(0, current() + direction))
+    track.scrollTo({
+      left: target * track.clientWidth,
+      behavior: motion.matches ? 'instant' : 'smooth',
+    })
+  }
+
+  previous.addEventListener('click', () => moveGallery(-1))
+  next.addEventListener('click', () => moveGallery(1))
+  track.addEventListener('scroll', updateGallery, {passive:true})
+  gallery.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+    event.preventDefault()
+    moveGallery(event.key === 'ArrowLeft' ? -1 : 1)
+  })
+  controls.hidden = false
+  updateGallery()
+}
 const sections = links.map(link => document.querySelector(link.hash))
 const rows = [...document.querySelectorAll('article, #vol > *, .chapter, .step, dl > div, #contact > *')]
 const clamp = x => Math.min(1, Math.max(0, x))

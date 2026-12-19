@@ -8,7 +8,7 @@ button{background:none;border:none;cursor:pointer;padding:0;font:inherit}
 header:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:#ffb586;transform-origin:left;transform:scaleX(var(--read,0))}
 header{position:fixed;inset:0 0 auto;z-index:5;color:white;transition:background .3s}
 .scrolled header{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(22px);color:var(--fg);box-shadow:0 1px var(--line)}
-nav,.links,.actions,footer,.primary,.secondary,.hero-foot,.hero-foot a,.intro{display:flex;align-items:center}
+nav,.links,.actions,footer,.primary,.hero-foot,.hero-foot a,.intro{display:flex;align-items:center}
 nav{height:82px;justify-content:space-between}
 .logo{font-size:30px;font-weight:750;letter-spacing:-2px}
 span,.intro{color:var(--accent)}
@@ -35,11 +35,10 @@ h1,h2,h3,p{margin:0}
 h1{font-size:clamp(68px,min(8.15vw,14vh),148px);line-height:.93;letter-spacing:-.075em;margin-left:-.045em}
 .bio{font-size:clamp(18px,1.48vw,23px);line-height:1.48;color:#e3eaf5;letter-spacing:-.012em;max-width:23em;margin-top:28px;text-wrap:pretty}
 .actions{gap:14px;margin-top:32px;flex-wrap:wrap}
-.primary,.secondary{padding:15px 23px;font-size:15px;font-weight:600;gap:14px;border-radius:99px;width:fit-content;transition:.25s}
+.primary{padding:15px 23px;font-size:15px;font-weight:600;gap:14px;border-radius:99px;width:fit-content;transition:.25s}
 .primary{background:var(--fg);color:var(--bg)}
 #accueil .primary{background:white;color:#071526}
-.secondary{box-shadow:inset 0 0 0 1px #ffffff65;background:#ffffff12;backdrop-filter:blur(16px)}
-.primary:hover,.secondary:hover{transform:translateY(-3px);box-shadow:0 6px 26px #ffb58638}
+.primary:hover{transform:translateY(-3px);box-shadow:0 6px 26px #ffb58638}
 .hero-foot{position:absolute;inset:auto 0 4.5vh;gap:26px;font-size:14px}
 .hero-foot a{gap:12px}
 .hero-foot a:hover{color:#ffbf98}
@@ -66,10 +65,40 @@ dialog::backdrop{background:#0009;backdrop-filter:blur(12px)}
 dialog div{padding:32px}
 form button{top:16px;right:16px;color:white;background:#071526aa}
 dialog p{margin:15px 0}
-.project-screenshot{margin:24px 0 0}
-.project-screenshot a{display:block;border-radius:12px}
-.project-screenshot img{height:auto;border-radius:inherit}
-.project-screenshot figcaption{margin-top:8px;color:var(--muted);font-size:14px}
+.simnavpro-dialog{width:min(94%,820px)}
+.simnavpro-dialog form{position:sticky;top:0;z-index:2;height:0}
+.gallery-track{
+  display:flex;
+  padding:0;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;
+}
+.project-gallery:has(.gallery-controls:not([hidden])) .gallery-track{scrollbar-width:none}
+.gallery-track figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
+.gallery-track a{display:block}
+.gallery-track a:focus-visible,.gallery-track:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.gallery-track img{width:100%;height:auto;aspect-ratio:8/5;object-fit:contain;background:#151923}
+.gallery-track figcaption{padding:10px clamp(16px,4vw,32px) 0;color:var(--muted);font-size:14px}
+.gallery-controls:not([hidden]){
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:8px;
+  padding:8px clamp(16px,4vw,32px) 0;
+}
+.gallery-position{margin-right:8px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.gallery-controls button{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  background:color-mix(in srgb,var(--fg) 10%,var(--panel));
+}
+.gallery-controls button:hover{background:color-mix(in srgb,var(--fg) 18%,var(--panel))}
+.gallery-controls button[aria-disabled=true]{opacity:.4;cursor:default}
 .project-poster{text-decoration:underline;text-underline-offset:.2em}
 body:has(dialog[open]){overflow:hidden}
 .step,footer,#contact,dt,dd{border-top:1px solid var(--line)}
@@ -100,7 +129,6 @@ footer a:hover{color:var(--accent)}
   nav{height:62px}
   .logo{font-size:23px}
   .links{font-size:12px;gap:3vw}
-  .links a:first-child{display:none}
   #theme{width:32px;height:32px}
   .opening>.wrap:first-child{padding-left:0}
   .sky img{height:57svh;object-position:12% 42%}

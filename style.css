@@ -24,8 +24,9 @@ svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 #theme svg+svg,.light #theme svg:first-child{display:none}
 .light #theme svg+svg{display:block}
 .sky{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden;background:#061326}
-.sky img{width:100%;height:100%;object-fit:cover;object-position:18% center}
-.sky:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#02112590,transparent 58%),linear-gradient(#00112755,transparent 23% 68%,#020c1dba)}
+.sky img{width:100%;height:100%;object-fit:cover;object-position:44% 42%}
+.sky:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 28%,#06132626 39%,#061326cf 56%,#061326db),linear-gradient(#061326bd,transparent 24% 70%,#020c1dcb)}
+.opening>.wrap:first-child{padding-left:min(46vw,665px)}
 #accueil .opening{position:relative;display:grid;align-items:center;min-height:100svh;color:white;padding:110px 0}
 h1,h2,h3,p{margin:0}
 #accueil>div:has(:focus-visible){opacity:1!important;filter:none!important}
@@ -96,8 +97,9 @@ footer a:hover{color:var(--accent)}
   .links{font-size:12px;gap:3vw}
   .links a:first-child{display:none}
   #theme{width:32px;height:32px}
-  .sky img{height:57svh;object-position:76% 50%}
-  .sky:after{background:linear-gradient(#0313299c,transparent 16svh,transparent 29svh,#061326 56svh)}
+  .opening>.wrap:first-child{padding-left:0}
+  .sky img{height:57svh;object-position:12% 42%}
+  .sky:after{background:linear-gradient(#031329e6,transparent 18svh,transparent 28svh,#061326e6 42svh,#061326 56svh)}
   #accueil .opening{align-items:end;padding:42svh 0 84px}
   h1{font-size:clamp(57px,15vw,91px)}
   .intro{font-size:10px;gap:9px;letter-spacing:.115em;margin-bottom:16px}
@@ -130,7 +132,7 @@ footer a:hover{color:var(--accent)}
 }
 
 /* Le ciel reste en place pendant le passage de l’accueil aux projets. */
-.sky{transform-origin:67% 47%}
+.sky{transform-origin:32% 42%}
 .bridge{position:relative;display:grid;align-items:center;min-height:90svh;padding:110px 0;color:white;text-align:center}
 .bridge .intro{justify-content:center}
 .bridge .intro:after{content:"";width:38px;height:1px;background:currentColor}

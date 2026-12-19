@@ -20,7 +20,8 @@ Les sources du site se trouvent à la racine du dépôt.
 | `index.html` | Présentation, projets, parcours, compétences et coordonnées |
 | `style.css` | Mise en page, adaptation aux écrans mobiles et thèmes clair et sombre |
 | `app.js` | Thème, fiches projets, progression et transitions au défilement |
-| `horizon.jpg`, `sim.webp`, `mea.webp` | Illustrations conceptuelles générées pour le portfolio |
+| `cockpit.webp` | Photographie d’accueil |
+| `sim.webp`, `mea.webp` | Illustrations conceptuelles générées pour le portfolio |
 | `CV-Alexandre-Perrin.pdf` | CV public téléchargeable |
 
 ## Publication

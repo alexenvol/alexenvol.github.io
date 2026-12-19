@@ -66,6 +66,7 @@ dialog::backdrop{background:#0009;backdrop-filter:blur(12px)}
 dialog div{padding:32px}
 form button{top:16px;right:16px;color:white;background:#071526aa}
 dialog p{margin:15px 0}
+.project-poster{text-decoration:underline;text-underline-offset:.2em}
 body:has(dialog[open]){overflow:hidden}
 .step,footer,#contact,dt,dd{border-top:1px solid var(--line)}
 dl{margin:0}
@@ -180,6 +181,35 @@ article strong,article small{
   .actions svg{display:none}
   #contact .primary{padding:14px 10px;font-size:13px}
   .cards strong{bottom:76px}
+}
+@media(max-width:500px){
+  .cards strong{font-size:clamp(23px,6.6vw,34px);max-width:90%;bottom:58px}
+}
+
+#vol{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(24px,5vw,76px);
+  border-top:1px solid var(--line);
+}
+.flight-photo{
+  height:auto;
+  aspect-ratio:3/2;
+  border-radius:24px;
+}
+.flight-copy h2{
+  font-size:clamp(38px,5vw,74px);
+  margin-bottom:22px;
+  text-wrap:balance;
+}
+.flight-copy p{
+  color:var(--muted);
+  font-size:clamp(16px,1.45vw,20px);
+}
+.flight-copy p+p{margin-top:16px}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  #vol{grid-template-columns:1fr}
 }
 @media(max-height:550px) and (orientation:landscape){
   #accueil .opening{padding:78px 0}

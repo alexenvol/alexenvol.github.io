@@ -13,7 +13,7 @@
 <div class="sky" aria-hidden="true"><img src="cockpit.webp" fetchpriority="high" alt=""></div>
 <header><nav>
 <a href="#accueil" class="logo" aria-label="Alexandre Perrin, accueil">AP<span>.</span></a>
-<div class="links"><a href="#accueil" aria-current="location">Accueil</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+<div class="links"><a href="#accueil" aria-current="location">Accueil</a><a href="#projets">Projets</a><a href="#vol">Vol</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
 <button id="theme" aria-label="Activer le mode clair"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
 </nav></header>
 <main>
@@ -30,30 +30,38 @@
 </div></section>
 <section id="projets">
 <div class="bridge"><div class="wrap">
-<p class="intro">01 / Mes projets</p>
-<h2>Du ciel à la mer<span>.</span></h2>
-<p>Sur un simulateur de vol, je compare deux trajectoires. En mer, je participe à la conception d’un voilier de recherche.</p>
+<h2>Mes projets<span>.</span></h2>
 </div></div>
 <div class="cards wrap">
 <article>
-<button aria-haspopup="dialog"><img loading="lazy" src="sim.webp" alt=""><strong>SimNavPro</strong><small>Comparer le plan de vol à la trajectoire réelle dans X-Plane 12</small><i aria-hidden="true">+</i></button>
+<button aria-haspopup="dialog"><img loading="lazy" src="simnavpro.webp" alt=""><strong>SimNavPro</strong><small>Comparer le plan de vol à la trajectoire réelle dans X-Plane 12</small><i aria-hidden="true">+</i></button>
 <dialog aria-labelledby="sim"><form method="dialog"><button aria-label="Fermer">×</button></form>
-<img src="sim.webp" alt="Illustration d’une trajectoire aérienne">
+<img loading="lazy" src="simnavpro.webp" alt="Capture de SimNavPro montrant un vol transatlantique, le trafic et les vents sur le globe">
 <div><span>Projet personnel</span><h3 id="sim">SimNavPro</h3>
 <p>Quand je vole sur X-Plane 12, je veux pouvoir comparer la route prévue à celle que j’ai réellement suivie. J’ai développé SimNavPro pour les réunir sur un globe interactif.</p>
 <p>L’application importe le plan de vol depuis SimBrief et suit l’avion en temps réel. Le tracé change de couleur selon l’altitude. Après l’atterrissage, le mode replay permet de revoir une approche point par point.</p>
 <b>MapLibre · SimBrief · X-Plane 12</b></div></dialog>
 </article>
 <article>
-<button aria-haspopup="dialog"><img loading="lazy" src="mea.webp" alt=""><strong>MEA</strong><small>Tester le pilotage à distance d’un voilier de recherche</small><i aria-hidden="true">+</i></button>
-<dialog aria-labelledby="mea"><form method="dialog"><button aria-label="Fermer">×</button></form>
-<img src="mea.webp" alt="Illustration conceptuelle d’un voilier autonome">
-<div><span>Projet collectif · ENIB · 2026</span><h3 id="mea">MEA</h3>
-<p>Comment mesurer les courants et la turbidité de l’eau près des côtes, sur plusieurs jours et sans équipage à bord ? C’est la question à l’origine du projet Lincroyap.</p>
-<p>À l’ENIB, nous travaillons sur MEA, un voilier d’essai qui permet de tester les choix techniques avant leur intégration au futur voilier autonome. Le cahier des charges prévoit notamment un pilotage à distance et des échanges de données dans les deux sens.</p>
-<b>Navigation autonome · Instrumentation marine</b></div></dialog>
+<button aria-haspopup="dialog"><img loading="lazy" src="commande-haptique.webp" alt=""><strong>Commande haptique</strong><small>Piloter un moteur à partir de la déformation d’une lame</small><i aria-hidden="true">+</i></button>
+<dialog aria-labelledby="haptique"><form method="dialog"><button aria-label="Fermer">×</button></form>
+<img loading="lazy" src="commande-haptique.webp" alt="Schéma du montage utilisé pour mesurer la déformation de la lame">
+<div><span>Projet collectif · ENIB</span><h3 id="haptique">Commande haptique</h3>
+<p>Nous avons conçu un dispositif qui commande la position d’un moteur pas à pas à partir de la force exercée sur une lame métallique.</p>
+<p>Quatre jauges de déformation montées en pont de Wheatstone produisent un signal que la carte Nucleo STM32 lit après amplification. Les essais ont montré que la tension suivait la déformation et que le moteur se positionnait de façon stable.</p>
+<p><b>Instrumentation · Électronique analogique · STM32</b></p>
+<a class="linkedin project-poster" href="affiche-haptique.webp" target="_blank" rel="noopener">Voir l’affiche complète ↗</a></div></dialog>
 </article>
 </div></section>
+<section class="wrap" id="vol" aria-labelledby="titre-vol">
+  <img class="flight-photo" src="passion-vol.webp" width="1800" height="1200" loading="lazy"
+    alt="Vue depuis le cockpit d’un avion léger, face à des montagnes enneigées">
+  <div class="flight-copy">
+    <h2 id="titre-vol">La passion du vol<span>.</span></h2>
+    <p>Ma passion pour l’aviation remonte à mes premiers vols en planeur. Le vol sans moteur m’a fait découvrir à quel point l’observation du ciel et du relief change la façon de voler.</p>
+    <p>J’ai ensuite découvert les avions légers à moteur. Ces vols ont nourri ma curiosité pour la navigation et les instruments de bord, que je retrouve aujourd’hui dans SimNavPro, mon projet de suivi de vol sur simulateur.</p>
+  </div>
+</section>
 <section class="wrap" id="parcours">
 <div class="chapter"><p class="intro">02 / Expériences et formation</p><h2>Mon parcours<span>.</span></h2></div>
 <div class="entries">
@@ -70,7 +78,7 @@
 <b>Opérateur logistique · Stage ouvrier · Brest</b>
 <p>J’ai suivi les stocks, participé aux inventaires et tenu à jour les bases de données Excel pour assurer la traçabilité des opérations.</p></div></div>
 <div class="step"><span>2021 – 2026</span><div><h3>École nationale d’ingénieurs de Brest</h3>
-<p>Ma formation généraliste associe électronique, informatique et mécatronique. Le projet de voilier MEA m’a permis de réunir ces disciplines autour de la mesure en mer.</p></div></div>
+<p>Ma formation généraliste associe électronique, informatique et mécatronique. Le projet de commande haptique m’a permis de réunir ces disciplines autour de la mesure de force et du pilotage d’un moteur.</p></div></div>
 </div></section>
 <section class="wrap" id="competences">
 <div class="chapter"><p class="intro">03 / Savoir-faire</p><h2>Compétences<span>.</span></h2></div>

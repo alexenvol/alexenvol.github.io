@@ -22,7 +22,7 @@ const intro = bridge.querySelector('.wrap')
 const header = document.querySelector('header')
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
 const sections = links.map(link => document.querySelector(link.hash))
-const rows = [...document.querySelectorAll('article, .chapter, .step, dl > div, #contact > *')]
+const rows = [...document.querySelectorAll('article, #vol > *, .chapter, .step, dl > div, #contact > *')]
 const clamp = x => Math.min(1, Math.max(0, x))
 function smooth(x) {
   const t = clamp(x)

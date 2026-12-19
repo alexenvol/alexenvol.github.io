@@ -2,10 +2,10 @@
 
 [Découvrir mon portfolio](https://alexenvol.github.io/) · [Télécharger mon CV](https://alexenvol.github.io/CV-Alexandre-Perrin.pdf)
 
-Élève ingénieur généraliste à l’ENIB, je présente ici mon parcours, mes missions chez Transavia France et ArianeGroup, ainsi que deux projets de navigation aérienne et maritime.
+Élève ingénieur généraliste à l’ENIB, je présente ici mon parcours, mes missions chez Transavia France et ArianeGroup, ainsi que mes projets de navigation aérienne et d’instrumentation.
 
 - **SimNavPro** permet de comparer un plan de vol SimBrief à la trajectoire réellement suivie dans X-Plane 12 sur un globe interactif.
-- **MEA** est un voilier d’essai développé en équipe à l’ENIB pour tester des solutions de pilotage et de communication destinées à la recherche océanographique.
+- **Commande haptique** est un projet collectif de l’ENIB qui transforme la déformation mesurée sur une lame métallique en consigne de position pour un moteur pas à pas.
 
 ## Consulter le site en local
 
@@ -21,7 +21,8 @@ Les sources du site se trouvent à la racine du dépôt.
 | `style.css` | Mise en page, adaptation aux écrans mobiles et thèmes clair et sombre |
 | `app.js` | Thème, fiches projets, progression et transitions au défilement |
 | `cockpit.webp` | Photographie d’accueil |
-| `sim.webp`, `mea.webp` | Illustrations conceptuelles générées pour le portfolio |
+| `simnavpro.webp` | Capture de l’application SimNavPro |
+| `commande-haptique.webp`, `affiche-haptique.webp` | Aperçu et affiche complète du projet de commande haptique |
 | `CV-Alexandre-Perrin.pdf` | CV public téléchargeable |
 
 ## Publication

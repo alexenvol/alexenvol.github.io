@@ -4,7 +4,7 @@
 
 Élève ingénieur généraliste à l’ENIB, je présente ici mon parcours, mes missions chez Transavia France et ArianeGroup, ainsi que mes projets de navigation aérienne et d’instrumentation.
 
-- **SimNavPro** permet de comparer un plan de vol SimBrief à la trajectoire réellement suivie dans X-Plane 12 sur un globe interactif.
+- **SimNavPro** affiche les cartes d’approche, de départ (SID) et d’arrivée (STAR) d’aéroports du monde entier. Réservé à la simulation aérienne, le projet permet de s’entraîner aux approches à vue (VFR) et aux instruments (IFR) dans X-Plane 12, avec la possibilité de revoir la trajectoire et de répéter la manœuvre dans un environnement plus tolérant qu’un vol réel.
 - **Commande haptique** est un projet collectif de l’ENIB qui transforme la déformation mesurée sur une lame métallique en consigne de position pour un moteur pas à pas.
 
 ## Consulter le site en local
